@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Atlas Bloom — Product Detail | SILK Atelier</title>
+  <meta name="description" content="A masterpiece of cross-continental heritage. The Atlas Bloom fuses Milanese precision with Moroccan Zellij geometry. Discover the detail.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="product.css?v=2">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="SILK Home">
+      <div class="nav-logo-emblem">
+        <img src="assets/silk_emblem.png" alt="SILK emblem">
+      </div>
+      <span class="nav-logo-text">SILK</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="shop.html" class="nav-link">Shop All</a></li>
+      <li><a href="shop.html" class="nav-link active">Collection</a></li>
+      <li><a href="heritage.html" class="nav-link">Heritage</a></li>
+      <li><a href="#" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-icons">
+      <button class="nav-icon" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <button class="nav-icon" data-cart-open aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" aria-live="polite"></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="pt-nav"></div>
+
+  <!-- Product Section -->
+  <main>
+    <section class="product-section">
+      <div class="product-grid">
+        <!-- Gallery -->
+        <div class="product-gallery" id="product-gallery">
+          <div class="gallery-main">
+            <img id="gallery-main-img" src="assets/studio_product.png" alt="The Atlas Bloom — premium silk scarf">
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-info fade-in">
+          <nav class="product-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <a href="shop.html">Scarves</a> / The Atlas Bloom
+          </nav>
+
+          <h1 class="product-title">The Atlas Bloom</h1>
+          <p class="product-price">200dh</p>
+
+          <p class="product-description">
+            A masterpiece of cross-continental heritage, The Atlas Bloom fuses the structured precision of Milanese tailoring with the intricate, soulful geometry of Moroccan Zellij. Hand-woven from 12-micron Mulberry silk in Varese, each scarf carries within its pattern the memory of two cultures.
+          </p>
+
+          <div class="product-divider"></div>
+
+
+
+          <!-- Size -->
+          <div class="option-label" id="size-label">Size: <span id="selected-size">Carré 90</span></div>
+          <div class="size-options" role="radiogroup" aria-labelledby="size-label">
+            <button class="size-btn active" onclick="selectSize(this, 'Carré 90')" aria-pressed="true">Carré 90</button>
+            <button class="size-btn" onclick="selectSize(this, 'Scarf 140')" aria-pressed="false">Scarf 140</button>
+            <button class="size-btn" onclick="selectSize(this, 'Carré 70')" aria-pressed="false">Carré 70</button>
+          </div>
+
+          <!-- Actions -->
+          <div class="add-to-bag-row">
+            <button class="add-to-bag" id="add-to-bag-btn" onclick="handleAddToBag()">Add to Bag</button>
+            <button class="bespoke-btn" id="bespoke-btn" onclick="openBespokeModal()">Bespoke Inquiry</button>
+          </div>
+
+          <!-- Accordion -->
+          <div class="accordion-item" id="acc-dimensions">
+            <button class="accordion-trigger" onclick="toggleAccordion('acc-dimensions')" aria-expanded="false">
+              Dimensions <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p><strong>Carré 90:</strong> 90 × 90 cm — The signature square, versatile for all styling.</p>
+                <p><strong>Scarf 140:</strong> 140 × 35 cm — The elongated silhouette, ideal for draping.</p>
+                <p><strong>Carré 70:</strong> 70 × 70 cm — The compact format, perfect as a pocket square or hairpiece.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item" id="acc-care">
+            <button class="accordion-trigger" onclick="toggleAccordion('acc-care')" aria-expanded="false">
+              Care <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>Dry clean only. Store rolled in the provided silk pouch. Avoid direct sunlight for prolonged periods. Iron on the lowest setting with a protective cloth.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item" id="acc-heritage">
+            <button class="accordion-trigger" onclick="toggleAccordion('acc-heritage')" aria-expanded="false">
+              Heritage Notes <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>The geometric pattern of The Atlas Bloom is derived from 14th-century Zellij tilework found in the riads of Fes. The motif was abstracted by our Milanese design studio and translated into the silk weave using Jacquard looms maintained in Varese since 1923.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Emblem -->
+          <div style="margin-top:28px;display:flex;align-items:center;gap:12px;color:var(--on-surface-variant);font-size:12px;letter-spacing:0.08em;text-transform:uppercase">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="0.8">
+              <path d="M10 1 L19 5.5 L19 14.5 L10 19 L1 14.5 L1 5.5 Z"/>
+              <path d="M10 5 L15 7.75 L15 12.25 L10 15 L5 12.25 L5 7.75 Z"/>
+            </svg>
+            Handcrafted in Italy · Peace Silk Certified
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Band -->
+    <div class="product-quote">
+      <blockquote>"A bridge between the craftsmanship of Fes and the elegance of Milan."</blockquote>
+      <cite>— Vogue Italia</cite>
+    </div>
+
+    <!-- Complementary Pieces -->
+    <section class="complementary-section" aria-label="Complementary Pieces">
+      <div class="complementary-header">
+        <h2>Complementary Pieces</h2>
+        <a href="shop.html" class="label-caps" style="color:var(--on-surface-variant);text-decoration:underline">View All</a>
+      </div>
+      <div class="complementary-grid">
+        <a href="product.html?id=medina-dusk" class="product-card fade-in">
+          <div class="product-card-image">
+            <img src="https://plus.unsplash.com/premium_photo-1699537317988-b0d94b666661?auto=format&fit=crop&w=800&q=80" alt="Medina Dusk silk scarf" loading="lazy">
+          </div>
+          <div class="product-card-meta">
+            <div class="product-card-name">Medina Dusk</div>
+            <div class="product-card-price">200dh</div>
+          </div>
+        </a>
+        <a href="product.html?id=atlas-noir" class="product-card fade-in">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1601244005535-a48d21d951ac?auto=format&fit=crop&w=800&q=80" alt="Atlas Noir tribal print scarf" loading="lazy">
+          </div>
+          <div class="product-card-meta">
+            <div class="product-card-name">Atlas Noir</div>
+            <div class="product-card-price">200dh</div>
+          </div>
+        </a>
+        <a href="product.html?id=zellij-ivory" class="product-card fade-in">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1566534335938-05f1f2949435?auto=format&fit=crop&w=800&q=80" alt="Zellij Ivory summer scarf" loading="lazy">
+          </div>
+          <div class="product-card-meta">
+            <div class="product-card-name">Zellij Ivory</div>
+            <div class="product-card-price">200dh</div>
+          </div>
+        </a>
+        <a href="product.html?id=sahara-rose" class="product-card fade-in">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=800&q=80" alt="Sahara Rose chiffon scarf" loading="lazy">
+          </div>
+          <div class="product-card-meta">
+            <div class="product-card-name">Sahara Rose</div>
+            <div class="product-card-price">200dh</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bespoke Modal -->
+    <div class="modal-overlay" id="bespoke-modal" role="dialog" aria-modal="true" aria-label="Bespoke Inquiry">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 class="modal-title">Bespoke Inquiry</h2>
+          <button class="modal-close" onclick="closeBespokeModal()" aria-label="Close">
+            <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <p style="font-size:14px;color:var(--on-surface-variant);margin-bottom:28px;line-height:1.7">
+          Commission a personalised scarf — your colour palette, your motif, your dimensions. Our atelier will be in touch within 48 hours.
+        </p>
+        <form class="modal-form" onsubmit="handleBespokeSubmit(event)" novalidate>
+          <div class="form-field">
+            <input type="text" id="bespoke-name" placeholder=" " required>
+            <label for="bespoke-name">Full Name</label>
+          </div>
+          <div class="form-field">
+            <input type="email" id="bespoke-email" placeholder=" " required>
+            <label for="bespoke-email">Email Address</label>
+          </div>
+          <div class="form-field">
+            <textarea id="bespoke-message" rows="4" placeholder=" "></textarea>
+            <label for="bespoke-message">Your Vision</label>
+          </div>
+          <button type="submit" class="btn-primary" style="align-self:flex-start">Submit Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span style="font-family:var(--font-serif);font-size:22px;letter-spacing:0.1em">SILK</span>
+        <p>The intersection of Milanese high-fashion minimalism and Maghrebian artisanal soul.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram">In</a>
+          <a href="#" class="footer-social-link" aria-label="Pinterest">Pi</a>
+          <a href="#" class="footer-social-link" aria-label="Tiktok">Tk</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Discover</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="heritage.html">Our Heritage</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Legal</p>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Newsletter</p>
+        <div class="footer-newsletter-input-wrap">
+          <input type="email" placeholder="Your email" aria-label="Newsletter email">
+          <button type="button">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copyright">© 2024 SILK Maroc Italia. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2"></script>
+  <script>
+    let currentProduct = null;
+    let selectedSize = 'Carré 90';
+
+    function selectSize(el, label) {
+      document.querySelectorAll('.size-btn').forEach(s => { s.classList.remove('active'); s.setAttribute('aria-pressed','false'); });
+      if(el) { el.classList.add('active'); el.setAttribute('aria-pressed','true'); }
+      selectedSize = label;
+      document.getElementById('selected-size').textContent = label;
+    }
+
+    // Load Product Data
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'atlas-bloom'; // fallback
+      
+      currentProduct = PRODUCTS.find(p => p.id === id);
+      if (!currentProduct) return;
+
+      // Update DOM
+      document.title = `${currentProduct.name} — Product Detail | SILK Atelier`;
+      document.querySelector('.product-title').textContent = currentProduct.name;
+      document.querySelector('.product-price').textContent = `${currentProduct.price}dh`;
+      document.querySelector('.product-description').textContent = currentProduct.description;
+      document.getElementById('gallery-main-img').src = currentProduct.image;
+      document.getElementById('gallery-main-img').alt = currentProduct.name;
+      
+      // Update breadcrumb
+      const breadcrumb = document.querySelector('.product-breadcrumb');
+      breadcrumb.innerHTML = `<a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <a href="shop.html">Scarves</a> / ${currentProduct.name}`;
+      
+      // Select appropriate size based on product data
+      const targetSize = currentProduct.size === 'scarf-140' ? 'Scarf 140' : (currentProduct.size === 'carre-70' ? 'Carré 70' : 'Carré 90');
+      const sizeBtn = document.querySelector(`.size-btn[onclick*="${targetSize}"]`);
+      selectSize(sizeBtn, targetSize);
+    });
+
+    // Add to bag
+    function handleAddToBag() {
+      if (!currentProduct) return;
+      addToCart({
+        id: currentProduct.id,
+        name: currentProduct.name,
+        price: currentProduct.price,
+        size: selectedSize,
+        image: currentProduct.image
+      });
+    }
+
+    // Accordion
+    function toggleAccordion(id) {
+      const item = document.getElementById(id);
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.accordion-item.open').forEach(el => {
+        el.classList.remove('open');
+        el.querySelector('.accordion-body').classList.remove('open');
+        el.querySelector('.accordion-trigger').setAttribute('aria-expanded','false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        item.querySelector('.accordion-body').classList.add('open');
+        item.querySelector('.accordion-trigger').setAttribute('aria-expanded','true');
+      }
+    }
+
+    // Bespoke Modal
+    function openBespokeModal() {
+      document.getElementById('bespoke-modal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBespokeModal() {
+      document.getElementById('bespoke-modal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('bespoke-modal').addEventListener('click', e => {
+      if (e.target === e.currentTarget) closeBespokeModal();
+    });
+    function handleBespokeSubmit(e) {
+      e.preventDefault();
+      closeBespokeModal();
+      showToast('Inquiry received — we will be in touch shortly');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

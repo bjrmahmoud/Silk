@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Collection — New Arrivals | SILK Atelier</title>
+  <meta name="description" content="Discover the SILK Atelier new arrivals collection. Handcrafted luxury silk scarves blending Milanese craftsmanship with Moroccan artistry.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="SILK Home">
+      <div class="nav-logo-emblem">
+        <img src="assets/silk_emblem.png" alt="SILK emblem">
+      </div>
+      <span class="nav-logo-text">SILK</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="shop.html" class="nav-link active">Shop All</a></li>
+      <li><a href="shop.html" class="nav-link">Collection</a></li>
+      <li><a href="heritage.html" class="nav-link">Heritage</a></li>
+      <li><a href="#" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-icons">
+      <button class="nav-icon" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <button class="nav-icon" data-cart-open aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" aria-live="polite"></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="pt-nav"></div>
+
+  <!-- Shop Header -->
+  <header class="shop-header">
+    <nav class="shop-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> / <span>The Collection</span>
+    </nav>
+    <h1 class="shop-title">New Arrivals</h1>
+    <p class="shop-subtitle">01 — 24 Collection &nbsp;·&nbsp; 12 Pieces</p>
+  </header>
+
+  <div class="zellij-separator" aria-hidden="true"></div>
+
+  <!-- Shop Body -->
+  <div class="shop-layout">
+    <!-- Sidebar -->
+    <aside class="shop-sidebar" aria-label="Filters">
+      <!-- Sort -->
+      <div class="filter-section">
+        <div class="filter-title" id="sort-toggle" aria-expanded="true" aria-controls="sort-body">
+          <span>Sort By</span> <span>−</span>
+        </div>
+        <div id="sort-body">
+          <select class="sort-select" id="sort-select" aria-label="Sort products">
+            <option value="newest">Newest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Material Filter -->
+      <div class="filter-section">
+        <div class="filter-title" id="material-toggle" aria-expanded="true" aria-controls="material-body">
+          <span>Material</span> <span>−</span>
+        </div>
+        <div class="filter-options" id="material-body">
+          <label class="filter-option" data-filter="material" data-value="charmeuse">
+            <div class="filter-checkbox"></div> Charmeuse
+          </label>
+          <label class="filter-option" data-filter="material" data-value="twill">
+            <div class="filter-checkbox"></div> Silk Twill
+          </label>
+          <label class="filter-option" data-filter="material" data-value="chiffon">
+            <div class="filter-checkbox"></div> Chiffon
+          </label>
+          <label class="filter-option" data-filter="material" data-value="crepe">
+            <div class="filter-checkbox"></div> Crêpe de Chine
+          </label>
+        </div>
+      </div>
+
+      <!-- Palette Filter -->
+      <div class="filter-section">
+        <div class="filter-title" id="palette-toggle" aria-expanded="true" aria-controls="palette-body">
+          <span>Palette</span> <span>−</span>
+        </div>
+        <div class="filter-options" id="palette-body">
+          <label class="filter-option" data-filter="palette" data-value="monochrome">
+            <div class="filter-checkbox"></div> Monochrome
+          </label>
+          <label class="filter-option" data-filter="palette" data-value="earthy">
+            <div class="filter-checkbox"></div> Earthy
+          </label>
+          <label class="filter-option" data-filter="palette" data-value="vibrant">
+            <div class="filter-checkbox"></div> Vibrant
+          </label>
+        </div>
+      </div>
+
+      <!-- Size Filter -->
+      <div class="filter-section">
+        <div class="filter-title" id="size-toggle" aria-expanded="true" aria-controls="size-body">
+          <span>Size</span> <span>−</span>
+        </div>
+        <div class="filter-options" id="size-body">
+          <label class="filter-option" data-filter="size" data-value="carre-90">
+            <div class="filter-checkbox"></div> Carré 90×90
+          </label>
+          <label class="filter-option" data-filter="size" data-value="scarf-140">
+            <div class="filter-checkbox"></div> Scarf 140×35
+          </label>
+          <label class="filter-option" data-filter="size" data-value="carre-70">
+            <div class="filter-checkbox"></div> Carré 70×70
+          </label>
+        </div>
+      </div>
+
+      <!-- Price Filter -->
+      <div class="filter-section">
+        <div class="filter-title">
+          <span>Price Range</span>
+        </div>
+        <div class="filter-options">
+          <label class="filter-label">
+            <input type="checkbox" value="under-300" onchange="toggleFilter('price', this.value)">
+            <div class="filter-checkbox"></div> Under 300dh
+          </label>
+          <label class="filter-label">
+            <input type="checkbox" value="300-500" onchange="toggleFilter('price', this.value)">
+            <div class="filter-checkbox"></div> 300dh – 500dh
+          </label>
+          <label class="filter-label">
+            <input type="checkbox" value="over-500" onchange="toggleFilter('price', this.value)">
+            <div class="filter-checkbox"></div> Over 500dh
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-outline" id="clear-filters-btn" style="width:100%;margin-top:8px;display:none">
+        Clear All Filters
+      </button>
+    </aside>
+
+    <!-- Product Grid -->
+    <div class="shop-grid-area">
+      <div class="shop-toolbar">
+        <span class="shop-count" id="product-count">12 Products</span>
+      </div>
+      <div class="product-grid" id="product-grid" aria-label="Product grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <div class="zellij-separator" aria-hidden="true"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span style="font-family:var(--font-serif);font-size:22px;letter-spacing:0.1em">SILK</span>
+        <p>The intersection of Milanese high-fashion minimalism and Maghrebian artisanal soul.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram">In</a>
+          <a href="#" class="footer-social-link" aria-label="Pinterest">Pi</a>
+          <a href="#" class="footer-social-link" aria-label="Tiktok">Tk</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Discover</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="heritage.html">Our Heritage</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Legal</p>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Shipping</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Newsletter</p>
+        <div class="footer-newsletter-input-wrap">
+          <input type="email" placeholder="Your email" aria-label="Newsletter email">
+          <button type="button">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copyright">© 2024 SILK Maroc Italia. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2"></script>
+  <script>
+    // ── Product Data is now in app.js ────────────────────────────────────────
+
+    // ── Filter State ─────────────────────────────────────────────────────────
+    const filters = { material: [], palette: [], size: [], price: [] };
+    let sortMode = 'newest';
+
+    // ── Render Grid ──────────────────────────────────────────────────────────
+    function renderGrid() {
+      const grid = document.getElementById('product-grid');
+      const count = document.getElementById('product-count');
+      let products = [...PRODUCTS];
+
+      // Apply filters
+      Object.entries(filters).forEach(([key, values]) => {
+        if (!values.length) return;
+        if (key === 'price') {
+          products = products.filter(p => values.some(v => {
+            if (v === 'under-300') return p.price < 300;
+            if (v === '300-500') return p.price >= 300 && p.price <= 500;
+            if (v === 'over-500') return p.price > 500;
+          }));
+        } else {
+          products = products.filter(p => values.includes(p[key]));
+        }
+      });
+
+      // Sort
+      if (sortMode === 'price-asc') products.sort((a,b) => a.price - b.price);
+      else if (sortMode === 'price-desc') products.sort((a,b) => b.price - a.price);
+      else if (sortMode === 'name') products.sort((a,b) => a.name.localeCompare(b.name));
+
+      count.textContent = `${products.length} Product${products.length !== 1 ? 's' : ''}`;
+
+      if (!products.length) {
+        grid.innerHTML = `<div class="no-results">No products match your selection.</div>`;
+        return;
+      }
+
+      grid.innerHTML = products.map(p => `
+        <article class="product-card fade-in" data-id="${p.id}">
+          <a href="product.html?id=${p.id}" class="product-card-image" tabindex="-1" aria-hidden="true">
+            ${p.tag ? `<div style="position:absolute;top:16px;left:16px;background:var(--primary);color:var(--on-primary);padding:4px 10px;font-size:9px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;z-index:1">${p.tag}</div>` : ''}
+            <img src="${p.image}" alt="${p.name} silk scarf" loading="lazy">
+          </a>
+          <div class="product-card-meta">
+            <a href="product.html?id=${p.id}">
+              <div class="product-card-name">${p.name}</div>
+            </a>
+            <div class="product-card-price">${p.price}dh</div>
+            <button class="product-card-quick-add" onclick="quickAdd(event,'${p.id}')">
+              Quick Add to Bag
+            </button>
+          </div>
+        </article>
+      `).join('');
+
+      // Re-run fade-in
+      setTimeout(() => {
+        document.querySelectorAll('.fade-in').forEach((el, i) => {
+          setTimeout(() => el.classList.add('visible'), i * 60);
+        });
+      }, 50);
+    }
+
+    // ── Quick Add ─────────────────────────────────────────────────────────────
+    function quickAdd(e, id) {
+      e.preventDefault();
+      e.stopPropagation();
+      const p = PRODUCTS.find(p => p.id === id);
+      if (!p) return;
+      addToCart({ id: p.id, name: p.name, price: p.price, size: 'Carré 90', color: 'Default', image: p.image });
+    }
+
+    // ── Filter UI ─────────────────────────────────────────────────────────────
+    document.querySelectorAll('[data-filter]').forEach(opt => {
+      opt.addEventListener('click', () => {
+        const { filter, value } = opt.dataset;
+        const idx = filters[filter].indexOf(value);
+        if (idx === -1) { filters[filter].push(value); opt.classList.add('active'); }
+        else { filters[filter].splice(idx, 1); opt.classList.remove('active'); }
+        document.getElementById('clear-filters-btn').style.display =
+          Object.values(filters).some(a => a.length) ? 'block' : 'none';
+        renderGrid();
+      });
+    });
+
+    document.getElementById('sort-select').addEventListener('change', e => {
+      sortMode = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById('clear-filters-btn').addEventListener('click', () => {
+      Object.keys(filters).forEach(k => filters[k] = []);
+      document.querySelectorAll('[data-filter].active').forEach(el => el.classList.remove('active'));
+      document.getElementById('clear-filters-btn').style.display = 'none';
+      renderGrid();
+    });
+
+    // Collapsible filter titles
+    document.querySelectorAll('.filter-title[id]').forEach(title => {
+      title.addEventListener('click', () => {
+        const bodyId = title.id.replace('-toggle', '-body');
+        const body = document.getElementById(bodyId);
+        if (!body) return;
+        const isOpen = body.style.display !== 'none';
+        body.style.display = isOpen ? 'none' : '';
+        title.classList.toggle('collapsed', isOpen);
+        title.querySelector('span:last-child').textContent = isOpen ? '+' : '−';
+      });
+    });
+
+    renderGrid();
+  </script>
+</body>
+</html>

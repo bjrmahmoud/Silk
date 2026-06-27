@@ -1,0 +1,89 @@
+﻿/* ============================================================
+   SHOP PAGE STYLES — shop.html
+   ============================================================ */
+
+/* Shop Header */
+.shop-header {
+  padding: 60px var(--edge-desktop) 40px;
+  border-bottom: 1px solid var(--primary);
+}
+.shop-breadcrumb { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-surface-variant); margin-bottom: 24px; }
+.shop-breadcrumb a:hover { color: var(--primary); }
+.shop-title { font-family: var(--font-serif); font-size: clamp(32px, 4vw, 56px); font-weight: 400; margin-bottom: 12px; }
+.shop-subtitle { font-size: 14px; color: var(--on-surface-variant); letter-spacing: 0.05em; }
+
+/* Shop Layout */
+.shop-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: calc(100vh - 200px);
+}
+
+/* Sidebar Filters */
+.shop-sidebar {
+  border-right: 1px solid var(--outline-variant);
+  padding: 40px 32px 40px var(--edge-desktop);
+}
+.filter-section { margin-bottom: 36px; }
+.filter-title {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
+  margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--outline-variant);
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+}
+.filter-title span { font-size: 18px; font-weight: 300; transition: transform 0.2s; }
+.filter-title.collapsed span { transform: rotate(-90deg); }
+.filter-options { display: flex; flex-direction: column; gap: 12px; }
+.filter-option {
+  display: flex; align-items: center; gap: 12px; cursor: pointer;
+  font-size: 13px; letter-spacing: 0.05em; color: var(--on-surface-variant);
+  transition: color 0.2s;
+}
+.filter-option:hover { color: var(--primary); }
+.filter-checkbox {
+  width: 16px; height: 16px; border: 1px solid var(--outline-variant);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  transition: border-color 0.2s, background 0.2s;
+}
+.filter-option.active .filter-checkbox { background: var(--primary); border-color: var(--primary); }
+.filter-option.active .filter-checkbox::after { content: ''; width: 8px; height: 5px; border-left: 1.5px solid white; border-bottom: 1.5px solid white; transform: rotate(-45deg) translateY(-1px); display: block; }
+.filter-option.active { color: var(--primary); }
+.sort-select {
+  width: 100%; padding: 10px 0; border: none; border-bottom: 1px solid var(--primary);
+  background: transparent; font-family: var(--font-sans); font-size: 13px;
+  letter-spacing: 0.05em; outline: none; cursor: pointer; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231b1c1c' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0 center;
+}
+
+/* Product Grid */
+.shop-grid-area { padding: 40px var(--edge-desktop) 40px 40px; }
+.shop-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; }
+.shop-count { font-size: 13px; letter-spacing: 0.05em; color: var(--on-surface-variant); }
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px var(--gutter);
+}
+.product-card-quick-add {
+  width: 100%; padding: 12px; background: var(--primary); color: var(--on-primary);
+  font-family: var(--font-sans); font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; border: none; cursor: pointer; margin-top: 12px;
+  opacity: 0; transform: translateY(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.25s;
+}
+.product-card:hover .product-card-quick-add { opacity: 1; transform: translateY(0); }
+.product-card-quick-add:hover { background: var(--on-surface-variant); }
+.no-results {
+  grid-column: 1 / -1; text-align: center; padding: 80px 0;
+  font-family: var(--font-serif); font-size: 24px; color: var(--on-surface-variant);
+}
+
+@media (max-width: 768px) {
+  .shop-layout { grid-template-columns: 1fr; }
+  .shop-sidebar { border-right: none; border-bottom: 1px solid var(--outline-variant); padding: 32px var(--edge-desktop); }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .product-grid { grid-template-columns: 1fr; }
+}
